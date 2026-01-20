@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+  color: #333;
+}
+
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #ffffff;
+  padding: 30px 20px;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+}
+
+.logo {
+  color: #ff4d4d;
+  margin-bottom: 40px;
+}
+
+.sidebar nav a {
+  display: block;
+  margin: 15px 0;
+  color: #444;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.sidebar nav a.active {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 40px;
+  position: relative;
+}
+
+/* Dark mode button */
+.top-controls {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+}
+
+#darkModeBtn {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.intro {
+  font-size: 18px;
+}
+
+.name {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.hero-text h1 span {
+  color: #ff4d4d;
+}
+
+.description {
+  margin: 20px 0;
+  color: #666;
+}
+
+.hire-btn {
+  background: #ff4d4d;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Image */
+.hero-image img {
+  width: 280px;
+  border-radius: 10px;
+}
+
+/* Dark Mode */
+.dark-mode {
+  background: #121212;
+  color: #eee;
+}
+
+.dark-mode .sidebar,
+.dark-mode .content {
+  background: #1e1e1e;
+}
+
+.dark-mode a {
+  color: #ccc;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-image img {
+    margin-top: 30px;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.section {
+  padding: 80px 0;
+}
